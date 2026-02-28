@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212; 
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+
+header {
+    background: linear-gradient(135deg, #000 48%, #fff 48%, #fff 52%, #000 52%);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid #e31b23;
+}
+
+header img {
+    filter: drop-shadow(0px 0px 10px rgba(255,255,255,0.5));
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+
+.mural-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+
+.card {
+    background-color: #ffffff;
+    color: #000000;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 8px solid #e31b23;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    cursor: default;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(227, 27, 35, 0.4); 
+    background-color: #f8f8f8;
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #333;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%; 
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+}
+footer {
+    background-color: #000; /* Fundo preto */
+    color: #fff;
+    padding: 40px 20px 10px 20px;
+    margin-top: 50px; /* Dá um espaço entre o mural e o rodapé */
+    border-top: 3px solid #e31b23; /* Linha vermelha de detalhe */
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around; /* Espalha as informações */
+    flex-wrap: wrap; /* Ajusta no celular */
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-info h3, .footer-social h3 {
+    color: #e31b23;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-info p {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.footer-info a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-info a:hover {
+    text-decoration: underline;
+    color: #e31b23;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #888;
+}
